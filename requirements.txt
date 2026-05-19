@@ -1,0 +1,1 @@
+1.requirement.txtpython-binance==1.9.19click==8.1.7
